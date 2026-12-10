@@ -6,6 +6,8 @@ Right-to-left support for the Claude Code chat panel in VS Code: Persian (Farsi)
 | --- | --- |
 | ![dark theme](extension/images/screenshot-dark.png) | ![light theme](extension/images/screenshot-light.png) |
 
+**Install:** [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=saeedhosseini.claude-code-persian-arabic-rtl), or search for *RTL for Claude Code* in the Extensions view.
+
 The extension itself, its full description and its license are in [`extension/`](extension/README.md).
 
 ## Development
