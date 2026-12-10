@@ -17,6 +17,8 @@ const RECORD = path.join(__dirname, 'patched-webviews.json');
 let output;
 const shownErrors = new Set();
 let retryTimer;
+/** one automatic reload prompt per window: if something else keeps rewriting the files, it must not nag */
+let reloadPrompted = false;
 
 function isEnabled() {
   return vscode.workspace.getConfiguration(SECTION).get('enabled', true);
@@ -125,7 +127,8 @@ async function sync(options = {}) {
     }
     return;
   }
-  if (activeChanged || options.announce) {
+  if (options.announce || (activeChanged && !reloadPrompted)) {
+    reloadPrompted = true;
     const reload = 'Reload Window';
     const message = remove
       ? 'The RTL look was removed from the Claude panel.'
