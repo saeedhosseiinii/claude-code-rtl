@@ -1,0 +1,90 @@
+{
+  "name": "claude-code-rtl",
+  "displayName": "RTL for Claude Code: Persian, Arabic, Hebrew, Urdu",
+  "description": "Right-to-left support for the Claude Code chat panel: each paragraph, list and table gets its own direction (Persian/Farsi, Arabic, Hebrew, Urdu, Pashto, Kurdish, Sindhi, Uyghur, Yiddish, Dhivehi, Syriac), plus RTL-friendly fonts, mermaid diagrams and SVG previews.",
+  "version": "0.2.0",
+  "publisher": "claude-code-rtl",
+  "license": "MIT",
+  "homepage": "https://github.com/saeedhosseiinii/claude-code-rtl#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/saeedhosseiinii/claude-code-rtl.git"
+  },
+  "bugs": {
+    "url": "https://github.com/saeedhosseiinii/claude-code-rtl/issues"
+  },
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#282a36",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "claude",
+    "claude code",
+    "anthropic",
+    "rtl",
+    "right to left",
+    "bidi",
+    "persian",
+    "farsi",
+    "arabic",
+    "hebrew",
+    "urdu",
+    "pashto",
+    "kurdish",
+    "sindhi",
+    "uyghur",
+    "yiddish",
+    "dhivehi",
+    "syriac",
+    "فارسی",
+    "عربي",
+    "עברית",
+    "اردو",
+    "vazirmatn",
+    "mermaid",
+    "ai chat"
+  ],
+  "extensionKind": [
+    "workspace"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "claudeCodeRtl.apply",
+        "title": "Apply the RTL look to the Claude panel",
+        "category": "RTL for Claude Code"
+      },
+      {
+        "command": "claudeCodeRtl.remove",
+        "title": "Remove the RTL look from the Claude panel",
+        "category": "RTL for Claude Code"
+      }
+    ],
+    "configuration": {
+      "title": "RTL for Claude Code",
+      "properties": {
+        "claudeCodeRtl.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Apply the RTL look to the Claude Code panel (shared by all windows). Turning it off gives Claude Code its own files back. Disabling the extension keeps the look; use this setting or the Remove command instead.",
+          "scope": "application"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:uninstall": "node ./uninstall.js"
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d5efc"/>
+      <stop offset="1" stop-color="#22c3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <!-- chat bubble, tail on the right as in an RTL chat -->
+  <path d="M48 64 h160 a20 20 0 0 1 20 20 v84 a20 20 0 0 1 -20 20 h-18 l14 30 l-46 -30 h-110 a20 20 0 0 1 -20 -20 v-84 a20 20 0 0 1 20 -20 z" fill="#ffffff"/>
+  <!-- right-aligned lines of text -->
+  <rect x="88" y="92" width="112" height="14" rx="7" fill="#6d5efc"/>
+  <rect x="64" y="119" width="136" height="14" rx="7" fill="#6d5efc" opacity=".55"/>
+  <rect x="120" y="146" width="80" height="14" rx="7" fill="#6d5efc" opacity=".55"/>
+  <!-- right-to-left arrow -->
+  <path d="M102 153 h-40 m14 -13 l-14 13 l14 13" fill="none" stroke="#22c3ee" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

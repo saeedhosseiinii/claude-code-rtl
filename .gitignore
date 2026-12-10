@@ -1,0 +1,6 @@
+# Claude Code's own files (Anthropic's, never published) and design sources used during development
+/backup/
+/source/
+/dist/
+node_modules/
+extension/patched-webviews.json
