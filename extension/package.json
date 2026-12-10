@@ -3,7 +3,7 @@
   "displayName": "RTL for Claude Code: Persian, Arabic, Hebrew, Urdu",
   "description": "Right-to-left support for the Claude Code chat panel: each paragraph, list and table gets its own direction (Persian/Farsi, Arabic, Hebrew, Urdu, Pashto, Kurdish, Sindhi, Uyghur, Yiddish, Dhivehi, Syriac), plus RTL-friendly fonts, mermaid diagrams and SVG previews.",
   "version": "0.2.1",
-  "publisher": "claude-code-rtl",
+  "publisher": "saeedhosseiinii",
   "license": "MIT",
   "homepage": "https://github.com/saeedhosseiinii/claude-code-rtl#readme",
   "repository": {
