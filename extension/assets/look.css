@@ -74,11 +74,8 @@ html:not(:has(body.vscode-high-contrast)) .userMessage_07S1Yg{
 }
 html:not(:has(body.vscode-high-contrast)) .userMessage_07S1Yg[dir="ltr"]{direction:ltr;}
 html:not(:has(body.vscode-high-contrast)) .userMessage_07S1Yg *{unicode-bidi:normal;text-align:inherit;}
-html:not(:has(body.vscode-high-contrast)) [class^="messageInput_"],
-html:not(:has(body.vscode-high-contrast)) [class*=" messageInput_"]{
-  font-family:var(--dc-font) !important;
-  line-height:1.8;
-}
+/* the message box is left alone: its invisible input and the visible copy under it must keep identical metrics,
+   or the caret and the mouse selection drift away from the text */
 
 /* the short notes between tool calls (new look): one row, direction from panel.js */
 .narrationSummary_OUz43g[dir]{unicode-bidi:isolate;text-align:start;}
