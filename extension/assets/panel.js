@@ -6,7 +6,7 @@
   }
   window.__rtlLookPanel = true;
 
-  var BLOCKS = '.root_-a7MRw :is(p,li,ul,ol,table,h1,h2,h3,h4,h5,h6,blockquote),.userMessage_07S1Yg,.narrationSummary_OUz43g';
+  var BLOCKS = '.root_-a7MRw :is(p,li,ul,ol,table,h1,h2,h3,h4,h5,h6,blockquote),.userMessage_07S1Yg,.narrationSummary_o3SSrg';
   var CODE = '.root_-a7MRw code.language-mermaid,.root_-a7MRw code.language-svg';
   var SKIP = { CODE: 1, PRE: 1, KBD: 1, UL: 1, OL: 1, TABLE: 1, svg: 1, SVG: 1 };
   var OURS = 'data-rtl-look';

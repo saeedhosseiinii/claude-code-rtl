@@ -78,10 +78,10 @@ html:not(:has(body.vscode-high-contrast)) .userMessage_07S1Yg *{unicode-bidi:nor
    or the caret and the mouse selection drift away from the text */
 
 /* the short notes between tool calls (new look): one row, direction from panel.js */
-.narrationSummary_OUz43g[dir]{unicode-bidi:isolate;text-align:start;}
-.narrationSummary_OUz43g[dir="rtl"]{direction:rtl;}
-.narrationSummary_OUz43g[dir="ltr"]{direction:ltr;}
-.narrationSummary_OUz43g{font-family:var(--dc-font);}
+.narrationSummary_o3SSrg[dir]{unicode-bidi:isolate;text-align:start;}
+.narrationSummary_o3SSrg[dir="rtl"]{direction:rtl;}
+.narrationSummary_o3SSrg[dir="ltr"]{direction:ltr;}
+.narrationSummary_o3SSrg{font-family:var(--dc-font);}
 
 /* ---------- Claude's reply: article look ---------- */
 .root_-a7MRw{
